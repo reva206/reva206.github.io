@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SPBU DI PEKANBARU</title>
+
+    <link rel="stylesheet" href="resources/ol.css">
+    <link rel="stylesheet" href="resources/ol-layerswitcher.css">
+    <link rel="stylesheet" href="resources/qgis2web.css">
+
+    <style>
+       html, body{
+    margin:0;
+    padding:0;
+    height:100%;
+    font-family:Arial, sans-serif;
+}
+
+.header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:24px;
+    font-weight:bold;
+}
+.map-container{
+    padding:15px;
+    background:#f8f9fa;
+}
+
+#map{
+    width:100%;
+    height:70vh;
+    border:3px solid #0d6efd;
+    border-radius:10px;
+    overflow:hidden;
+}
+#map{
+    width:95%;
+    height:70vh;
+    margin:15px auto;
+    border:3px solid #0d6efd;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.info-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    padding:15px;
+    background:#f8f9fa;
+}
+
+.info-card{
+    background:white;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:15px;
+    min-width:250px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.info-card h3{
+    margin-top:0;
+    color:#0d6efd;
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        Sistem Informasi Geografis SPBU di Kota Pekanbaru
+    </div>
+
+    <!-- Peta -->
+    <div class="map-container">
+    <div id="map">
+        <div id="popup" class="ol-popup">
+            <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+            <div id="popup-content"></div>
+        </div>
+    </div>
+</div>
+
+<div id="info-spbu" class="info-container"></div>
+
+    <!-- Script -->
+    <script src="resources/qgis2web_expressions.js"></script>
+    <script src="./resources/functions.js"></script>
+    <script src="./resources/ol.js"></script>
+    <script src="./resources/ol-layerswitcher.js"></script>
+    <script src="resources/photon-geocoder-autocomplete.min.js"></script>
+    <script src="resources/olms.js"></script>
+    <script src="layers/SPBU_Pekanbaru_1.js"></script>
+    <script src="layers/jalan_pkuhighway_pekanbaru_2.js"></script>
+    <script src="styles/SPBU_Pekanbaru_1_style.js"></script>
+    <script src="styles/jalan_pkuhighway_pekanbaru_2_style.js"></script>
+    <script src="./layers/layers.js"></script>
+    <script src="./resources/Autolinker.min.js"></script>
+    <script src="./resources/qgis2web.js"></script>
+
+</body>
+</html>
